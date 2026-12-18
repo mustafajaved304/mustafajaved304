@@ -21,18 +21,40 @@
 
 I build hands-on **Linux and cybersecurity projects**, with a focus on how systems behave under the hood and how to detect when something is wrong.
 
-```bash
-$ whoami
-mustafa — linux & security enthusiast
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <h3>🐧 Systems</h3>
+      <code>/proc</code> monitoring<br/>
+      Process control<br/>
+      Concurrency (<code>flock</code>)<br/>
+      Named-pipe IPC (<code>mkfifo</code>)<br/>
+      CPU scheduling simulations
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h3>🛡️ Detection</h3>
+      Rule-based threat detection<br/>
+      Phishing analysis<br/>
+      Malware behavior analysis<br/>
+      Log correlation<br/>
+      SOC automation
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h3>🧱 Building</h3>
+      Modular Bash CLIs<br/>
+      Python security tools<br/>
+      Web dashboards<br/>
+      Tested, documented code<br/>
+      Clean project structure
+    </td>
+  </tr>
+</table>
 
-$ cat interests.txt
-/proc monitoring · rule-based threat detection · process control
-concurrency (flock) · named-pipe IPC (mkfifo) · CPU scheduling simulations
-phishing detection · malware analysis · SOC automation
+<div align="center">
 
-$ echo $CURRENT_FOCUS
-"Turning security concepts into working, testable tools"
-```
+> 💡 *Turning security concepts into working, testable tools.*
+
+</div>
 
 ---
 
