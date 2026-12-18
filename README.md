@@ -1,7 +1,7 @@
 <!-- HEADER BANNER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:38bdf8&height=200&section=header&text=Mustafa%20Javed&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Linux%20%C2%B7%20Cybersecurity%20%C2%B7%20Systems%20Engineering&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Mustafa Javed banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:38bdf8&height=200&section=header&text=Mustafa%20Javed&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Linux%20%C2%B7%20Cybersecurity%20%C2%B7%20Systems%20Engineering&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Mustafa Mehmood Javed banner" />
 
 <a href="https://github.com/mustafajaved304">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Linux+%26+Security+Enthusiast;Building+threat+detection+tools;Bash+%C2%B7+Python+%C2%B7+Systems+Engineering;Learning+by+breaking+and+fixing+things" alt="Typing animation" />
